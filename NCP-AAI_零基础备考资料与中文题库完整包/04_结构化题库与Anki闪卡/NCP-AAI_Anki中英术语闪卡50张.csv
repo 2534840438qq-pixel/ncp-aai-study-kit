@@ -1,0 +1,201 @@
+﻿Front_英文术语,Back_中文详解与考场触发词,Tags_考纲标签
+Reactive vs Deliberative vs Hybrid Agent,"【反应式 / 审慎式 / 混合式智能体】
+反应式极快但无长远规划；审慎式会建模规划但较慢；生产首选混合式（快通道+深度规划结合）。
+
+🎯 考场英文触发词：low-latency trigger + multi-step planning → Hybrid",NCP-AAI::D1
+ReAct (Reasoning + Acting),"【推理与行动交替循环】
+Thought → Action → Observation 闭环，不断用外部工具返回的真实结果锚定推理，大幅压降幻觉。
+
+🎯 考场英文触发词：interleaved reasoning, external observation, grounding",NCP-AAI::D1
+Supervisor vs Router vs Parallel Pattern,"【主管 / 路由 / 并行编排模式】
+Supervisor 中心拆解委派；Router 一对一发给唯一专家最省钱；Parallel 同时跑无依赖子任务降总延迟。
+
+🎯 考场英文触发词：independent subtasks → Parallel; single specialist → Router",NCP-AAI::D1
+Stateful Orchestration & Checkpointing,"【有状态图编排与持久化检查点】
+用图结构（如 LangGraph）外置持久化执行状态，支持跨天暂停、人工审批断点续跑与崩溃恢复。
+
+🎯 考场英文触发词：suspend/resume, cycles, graph state, checkpoint",NCP-AAI::D1
+MCP vs A2A Protocol,"【模型上下文协议 vs 智能体间协议】
+MCP 标准化 Agent 连接外部工具与数据；A2A 标准化不同团队/框架的独立 Agent 互相发现与委派任务。
+
+🎯 考场英文触发词：Agent↔Tools = MCP; Agent↔Agent = A2A",NCP-AAI::D1
+Knowledge Graph / GraphRAG,"【知识图谱 / 图谱增强检索】
+以实体-关系边建模，专克金融反欺诈、供应链等“跨越 3–4 跳的复杂关系推理”。
+
+🎯 考场英文触发词：multi-hop relational reasoning, fraud rings",NCP-AAI::D1
+Termination Rules / Recursion Limit,"【终止护栏与步数/预算上限】
+强制设置最大迭代轮次与 Token 上限，防止多智能体互相踢皮球陷入死循环烧光预算。
+
+🎯 考场英文触发词：prevent infinite loop, max_iterations, budget cap",NCP-AAI::D1
+Structured Output / Constrained Decoding,"【结构化输出 / 受限解码】
+在 Token 采样层强制遵守 JSON Schema，配合 Pydantic 校验，彻底消除下游 JSON 解析崩溃。
+
+🎯 考场英文触发词：deterministic JSON parsing, schema adherence",NCP-AAI::D2
+Tool Bloat & Dynamic Tool Filtering,"【工具膨胀与动态工具检索】
+一次性塞入 80+ 工具会拉高费用并选错工具；先按意图检索过滤出 Top-K 候选工具再调用。
+
+🎯 考场英文触发词：too many tools, wrong tool selection → dynamic filtering",NCP-AAI::D2
+Transient Fault vs Permanent Error,"【瞬时故障 vs 永久错误】
+429/503/Timeout 属瞬时故障应退避重试；400/401/403/404 属永久错误绝不盲目重试！
+
+🎯 考场英文触发词：retry 429/503; fail immediately on 400/401",NCP-AAI::D2
+Exponential Backoff with Jitter,"【指数退避 + 随机抖动】
+重试间隔倍增并叠加随机扰动，打散高并发重试洪峰，防止把刚恢复的下游再次打挂（惊群效应）。
+
+🎯 考场英文触发词：thundering herd, rate limit recovery, capped retries",NCP-AAI::D2
+Circuit Breaker Pattern,"【断路器模式 (Closed/Open/Half-Open)】
+下游持续故障时 Open 快速失败保护线程池；冷却后 Half-Open 放少量探测请求，恢复则 Closed。
+
+🎯 考场英文触发词：fail fast, cascading failure, half-open probe",NCP-AAI::D2
+Idempotency Key,"【幂等键】
+为转账、下单等有副作用的写工具附带唯一请求 ID，保证网络超时重试绝不会重复扣款！
+
+🎯 考场英文触发词：side-effecting retry, prevent duplicate charges",NCP-AAI::D2
+Graceful Degradation / Fallback,"【优雅降级 / 兜底回退】
+主依赖宕机时切备用模型或只读缓存，并诚实告知用户局限，绝不静默瞎编或甩代码堆栈。
+
+🎯 考场英文触发词：fallback, cached read-only, transparent limitation",NCP-AAI::D2
+Dynamic Prompt Chaining,"【动态提示词链】
+把巨无霸单体 Prompt 拆成先分类、再按需加载精简规则的链式步骤，避免“Lost in the Middle”。
+
+🎯 考场英文触发词：giant prompt, missed middle instructions",NCP-AAI::D2
+RAGAS — Faithfulness,"【忠实度 / 事实一致性】
+衡量生成回复中的每句陈述是否都有检索上下文依据；分数低说明生成端出现幻觉瞎编。
+
+🎯 考场英文触发词：hallucination, unsupported claims → tighten prompt/low temp",NCP-AAI::D3
+RAGAS — Context Precision,"【上下文精确率】
+衡量召回片段里真正有用的文档是否排在靠前；分数低说明杂音多，应加 Cross-Encoder Reranker。
+
+🎯 考场英文触发词：noisy chunks, poor ranking → add Reranker",NCP-AAI::D3
+RAGAS — Context Recall,"【上下文召回率】
+衡量标准答案所需的关键事实是否都被检索出来；分数低说明漏检，需改分块/混合检索/Top-K。
+
+🎯 考场英文触发词：missing key facts → chunking / Hybrid Search / Top-K",NCP-AAI::D3
+Trajectory Evaluation,"【智能体执行轨迹评估】
+超越最终文案，检查中间工具是否选对、参数是否准确、是否绕了 8 步弯路浪费 Token。
+
+🎯 考场英文触发词：intermediate steps, tool accuracy, step efficiency",NCP-AAI::D3
+LLM-as-a-Judge & Biases,"【大模型裁判与偏差治理】
+强模型按 Rubric 自动打分，须防位置偏差(换序比较)、长度偏差与自恋偏差，并用人工黄金集校准。
+
+🎯 考场英文触发词：position bias, verbosity bias, golden dataset calibration",NCP-AAI::D3
+Stratified Task Slices,"【分层任务切片基准】
+按任务类别和风险拆分指标（如单独盯退款计算），防止总体平均分掩盖高风险任务的致命退化。
+
+🎯 考场英文触发词：average hides regression, per-slice gate",NCP-AAI::D3
+Temperature (Low vs High),"【采样温度参数】
+工具调用/JSON/SQL/事实问答必设低温 (0.0–0.2) 保确定性；创意营销文案才适当升温 (0.7–0.85)。
+
+🎯 考场英文触发词：deterministic tool calling → temperature 0.0–0.2",NCP-AAI::D3
+TTFT vs ITL (TPOT),"【首字延迟 vs Token 间延迟】
+TTFT 取决于排队与 Prefill 预填充速度（影响首字等待）；ITL 取决于显存带宽 Decode 速度（影响打字流畅度）。
+
+🎯 考场英文触发词：slow first token → prefill/queue; slow streaming → decode",NCP-AAI::D4
+Custom-Metric K8s Autoscaling,"【基于自定义推理指标的 K8s 扩容】
+LLM 推理时 CPU 往往很闲！绝不能靠 CPU 扩容，要基于 Queue Depth、KV Cache 或 GPU 利用率扩容。
+
+🎯 考场英文触发词：HPA/KEDA, queue depth, KV cache, not CPU",NCP-AAI::D4
+NVIDIA GPU Operator,"【K8s GPU 全栈自动化运维插件】
+自动在 Kubernetes GPU 节点部署与管理驱动、Container Toolkit、设备插件与 DCGM 遥测。
+
+🎯 考场英文触发词：automate GPU drivers & telemetry on K8s",NCP-AAI::D4
+Shadow vs Canary Deployment,"【影子部署 vs 金丝雀发布】
+Shadow 复制真实流量悄悄测新版本（零用户影响）；Canary 先放 5%–10% 真用户逐步验证放量。
+
+🎯 考场英文触发词：zero user impact → Shadow; gradual traffic → Canary",NCP-AAI::D4
+NVIDIA MIG (Multi-Instance GPU),"【多实例 GPU 硬件隔离切分】
+将单张 H100/A100 物理切分成多块独立小卡，安全混部 Embedding/Reranker/Guardrails 提利用率。
+
+🎯 考场英文触发词：hardware isolation for multiple small models",NCP-AAI::D4
+Stateless Compute + External State,"【无状态计算 + 外置共享状态】
+生产多副本容器不存本地会话内存，统一外置到 Redis/PostgreSQL，保障负载均衡切节点不失忆。
+
+🎯 考场英文触发词：multi-replica amnesia → externalize session state",NCP-AAI::D4
+NVIDIA Nsight Systems & GenAI-Perf,"【底层 GPU 剖析与推理压测工具】
+GenAI-Perf/Model Analyzer 压测吞吐与延迟拐点；Nsight Systems 画时间线抓 CUDA Kernel 与空转瓶颈。
+
+🎯 考场英文触发词：throughput/latency sweep + kernel timeline profiling",NCP-AAI::D4
+Semantic / Episodic / Procedural Memory,"【语义 / 情景 / 程序性记忆】
+Semantic 存事实与用户画像；Episodic 存过往具体成败经历；Procedural 存 SOP 手册与技能提示词。
+
+🎯 考场英文触发词：facts=Semantic, past events=Episodic, SOP=Procedural",NCP-AAI::D5
+Sliding Window + Rolling Summary,"【滑动窗口 + 滚动摘要】
+应对超长 60 轮对话的标准压缩法：保留近期原文 + 压缩早期关键约束 + 外部记忆按需检索。
+
+🎯 考场英文触发词：long conversation token explosion, lost constraints",NCP-AAI::D5
+Self-Consistency & Tree of Thoughts,"【自洽性投票与思维树】
+Self-Consistency 采样多条思维链多数投票；ToT 展开树状分支前瞻评估并支持死胡同回溯。
+
+🎯 考场英文触发词：majority vote = Self-Consistency; backtracking = ToT",NCP-AAI::D5
+Plan-and-Execute (Dynamic Re-planning),"【先规划后执行（带动态重规划）】
+先列全局计划清单再分步落实，遇环境突变按观察动态重规划；强探索任务亦可用 ReAct。
+
+🎯 考场英文触发词：upfront plan + adapt on observation",NCP-AAI::D5
+Reflection / Reflexion Loop,"【自我反思修正循环】
+结合单元测试/编译器等客观反馈或明确 Critic 标准自我纠偏，并务必设定最大反思次数上限。
+
+🎯 考场英文触发词：unit test feedback, self-critique + max retries",NCP-AAI::D5
+Hybrid Search + RRF + Reranker,"【混合检索 + 倒数融合 + 精排】
+Dense 抓语义 + BM25 抓精确 SKU/故障码，经 RRF 融合再由 Cross-Encoder Reranker 精排 Top-5。
+
+🎯 考场英文触发词：exact error codes / part numbers + semantic search",NCP-AAI::D6
+Linearization Loss & NeMo Retriever,"【线性化丢失与多模态文档提取】
+普通文本抽 PDF 会毁掉多栏财报表格结构；用 NeMo Retriever Extraction 保留 Markdown/HTML 表格。
+
+🎯 考场英文触发词：PDF financial tables scrambled → multimodal extraction",NCP-AAI::D6
+HNSW vs IVF-PQ Vector Index,"【高速图索引 vs 量化压缩索引】
+HNSW 查得快精度高但占内存；亿级超大规模且内存受限时选 IVF-PQ / 量化索引换大幅省内存。
+
+🎯 考场英文触发词：200M vectors, tight RAM → IVF-PQ",NCP-AAI::D6
+Metadata Pre-Filtering (RBAC),"【元数据前置过滤（权限与时效）】
+向量检索前按用户角色和生效状态硬过滤，既杜绝实习生搜到机密又过滤掉过期旧政策。
+
+🎯 考场英文触发词：enforce ACL before LLM context, active policy only",NCP-AAI::D6
+Time-Weighted Retriever,"【时间加权检索器】
+结合语义相似度与文档新鲜度衰减因子，优先召回最新发布的业务政策与动态信息。
+
+🎯 考场英文触发词：recency decay, outdated vs latest docs",NCP-AAI::D6
+NVIDIA NIM Microservices,"【NVIDIA 容器化优化推理微服务】
+开箱即用、OpenAI 兼容 API、自动匹配最优引擎、自带监控安全补丁且可私有化部署不出内网。
+
+🎯 考场英文触发词：turnkey self-hosted standard API microservice",NCP-AAI::D7
+Prefix Caching (KV Cache Reuse),"【前缀缓存 / KV 缓存复用】
+TensorRT-LLM 复用多轮 Agent 共享的长系统提示词 KV 状态，直接跳过重复 Prefill 猛降 TTFT。
+
+🎯 考场英文触发词：shared 3500-token system prompt across agent steps",NCP-AAI::D7
+In-Flight Batching,"【飞行中 / 连续批处理】
+新请求随时动态插队进运行批次，生成完立即返回释放槽位，彻底消除短请求干等长请求。
+
+🎯 考场英文触发词：continuous batching, requests join running batch",NCP-AAI::D7
+Speculative Decoding,"【投机解码】
+小草稿模型快速起草多个 Token，主大模型单次并行验证，数学无损前提下显著加速 Decode。
+
+🎯 考场英文触发词：draft model + target verify, lossless speedup",NCP-AAI::D7
+Triton Inference Server & Ensemble,"【Triton 多模型服务与集成流水线】
+统一托管 PyTorch/ONNX/TensorRT-LLM 异构模型；Ensemble 在服务端串联预处理+推理+后处理降网耗。
+
+🎯 考场英文触发词：multi-framework serving, server-side chained pipeline",NCP-AAI::D7
+NVIDIA NeMo Agent Toolkit (AgentIQ),"【NeMo 智能体连接与剖析工具包】
+框架无关（连 LangGraph/CrewAI/LlamaIndex）、深度接 MCP、内置细粒度 Profiler 找耗时与 Token 瓶颈。
+
+🎯 考场英文触发词：framework-agnostic, MCP, profiler bottleneck analysis",NCP-AAI::D7
+NeMo Guardrails (5 Rail Types),"【NeMo 五层可编程安全护栏】
+Colang/YAML 定义：Input(拦输入)、Dialog(控话题)、Retrieval(防RAG毒文档)、Execution(管工具)、Output(查幻觉毒性)。
+
+🎯 考场英文触发词：Colang, Input/Dialog/Retrieval/Execution/Output",NCP-AAI::D7
+OpenTelemetry / LangSmith Tracing,"【分布式链路追踪 (Trace & Span)】
+用全局 trace_id 与嵌套 Span 完整记录多步检索/工具/LLM 耗时与报错，实现秒级黑盒根因诊断。
+
+🎯 考场英文触发词：root cause diagnosis, multi-step spans",NCP-AAI::D8
+NVIDIA Data Flywheel,"【NVIDIA 数据飞轮】
+生产日志与人工反馈 → 脱敏策展 (NeMo Curator) → 蒸馏微调更小更快专用模型 → 评测灰度上线循环。
+
+🎯 考场英文触发词：continuous distillation from production traces",NCP-AAI::D8
+Indirect Prompt Injection & Defense-in-Depth,"【间接提示词注入与纵深防御】
+恶意指令藏在外部网页/PDF 中劫持工具；绝不单靠 Prompt，须用 Retrieval/Execution Rails + 最小权限 + HITL。
+
+🎯 考场英文触发词：malicious retrieved text, layered safety, least privilege",NCP-AAI::D9
+HITL Interrupt & Avoiding Rubber-Stamping,"【风险分级断点审批与防审批疲劳】
+高风险不可逆动作触发 interrupt 审批且展示“简洁理由+证据引用”（非原始 CoT），低风险自动执行防麻木乱点。
+
+🎯 考场英文触发词：risk-based approval, concise rationale + citations, kill switch",NCP-AAI::D10

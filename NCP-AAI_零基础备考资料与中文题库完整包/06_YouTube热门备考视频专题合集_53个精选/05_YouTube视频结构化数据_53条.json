@@ -1,0 +1,532 @@
+[
+  {
+    "id": "yt01",
+    "track": "中文零基础启蒙",
+    "lang": "中文",
+    "domains": "D1, D5",
+    "channel": "Hung-yi Lee (李宏毅教授)",
+    "title": "【生成式AI時代下的機器學習(2025)】第二講：一堂課搞懂AI Agent 的原理",
+    "url": "https://www.youtube.com/watch?v=M2Yg1kwPpts",
+    "note": "中文区封神级入门课(48万+播放)，讲透AI Agent经验调整、工具调用与规划反思"
+  },
+  {
+    "id": "yt02",
+    "track": "中文零基础启蒙",
+    "lang": "中文",
+    "domains": "D2, D5, D6",
+    "channel": "Hung-yi Lee (李宏毅教授)",
+    "title": "【生成式AI導論2025】第2講：上下文工程 (Context Engineering) — AI Agent 背後的關鍵技術",
+    "url": "https://www.youtube.com/watch?v=lVdajtNpaGI",
+    "note": "讲透记忆压缩、RAG注入与工具描述如何决定Agent表现，附Colab演示"
+  },
+  {
+    "id": "yt03",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D1, D5",
+    "channel": "Andrew Ng / Snowflake",
+    "title": "Andrew Ng Explores The Rise Of AI Agents And Agentic Reasoning",
+    "url": "https://www.youtube.com/watch?v=KrRD7r7y7NY",
+    "note": "110万+播放演讲，系统阐述反思、工具使用、规划、多智能体协作四大设计模式"
+  },
+  {
+    "id": "yt04",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D1, D3",
+    "channel": "Andrew Ng / Sequoia",
+    "title": "What's Next for AI Agentic Workflows ft. Andrew Ng",
+    "url": "https://www.youtube.com/watch?v=sal78ACtGTc",
+    "note": "剖析为什么“小模型+迭代Agentic工作流”能超越超大模型单次生成"
+  },
+  {
+    "id": "yt05",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D1, D5",
+    "channel": "IBM Technology",
+    "title": "What are AI Agents?",
+    "url": "https://www.youtube.com/watch?v=F8NKVhkZZWI",
+    "note": "60万+播放白板动画，8分钟建立英文智能体感知/推理/工具闭环语感"
+  },
+  {
+    "id": "yt06",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D1, D5, D6",
+    "channel": "IBM Technology",
+    "title": "Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know",
+    "url": "https://www.youtube.com/watch?v=X4FVEEegCbk",
+    "note": "极易考概念辨析：文档用RAG、经验用Memory、SOP用Skills、连外部世界用MCP"
+  },
+  {
+    "id": "yt07",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D1, D2",
+    "channel": "IBM Technology",
+    "title": "MCP vs API: Simplifying AI Agent Integration with External Data",
+    "url": "https://www.youtube.com/watch?v=7j1t3UZA1TY",
+    "note": "130万+播放爆款，讲清Model Context Protocol如何统一工具集成"
+  },
+  {
+    "id": "yt08",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D6",
+    "channel": "IBM Technology",
+    "title": "What is Retrieval-Augmented Generation (RAG)?",
+    "url": "https://www.youtube.com/watch?v=T-D1OfcDW1M",
+    "note": "零基础RAG白板精讲与“RAG vs 微调”考场边界对比"
+  },
+  {
+    "id": "yt09",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "D6",
+    "channel": "IBM Technology",
+    "title": "ETL Isn't Dead: Why AI Agents Need Real-Time Data Pipelines",
+    "url": "https://www.youtube.com/watch?v=uvnB5U1Iego",
+    "note": "对应考纲6.3/6.5：企业级Agent为何需要实时增量ETL数据管道"
+  },
+  {
+    "id": "yt10",
+    "track": "全球顶流宏观通识",
+    "lang": "EN",
+    "domains": "全考纲",
+    "channel": "IBM Technology",
+    "title": "AI Agents Explained（完整官方白板播放列表合集）",
+    "url": "https://www.youtube.com/playlist?list=PLOspHqNVtKAB6AzNie7BrFhbg4dv4Gfz8",
+    "note": "碎片时间刷Agentic AI英文白板概念的最佳播放列表"
+  },
+  {
+    "id": "yt11",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "考情总览",
+    "channel": "Cloudbrewery",
+    "title": "NCP-AAI Exam Explained: Format, Rules and 10 Topic Areas (Course 0.1)",
+    "url": "https://www.youtube.com/watch?v=-WH0ycMLO54",
+    "note": "最新2026考纲规则、题型结构与10大领域权重详解"
+  },
+  {
+    "id": "yt12",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D2",
+    "channel": "Cloudbrewery",
+    "title": "Streaming AI Agent Responses and User Feedback",
+    "url": "https://www.youtube.com/watch?v=1uZjdbKv908",
+    "note": "对应考纲2.5：实时流式输出与动态反馈机制精讲"
+  },
+  {
+    "id": "yt13",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "备考规划",
+    "channel": "Manifold AI Learning",
+    "title": "NVIDIA Agentic AI Certification Roadmap (NCP-AAI Guide)",
+    "url": "https://www.youtube.com/watch?v=1RgobueHZ1w",
+    "note": "系统备考路线图、高频挂科雷区与针对性补漏建议"
+  },
+  {
+    "id": "yt14",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "答题技巧",
+    "channel": "Manifold AI Learning",
+    "title": "NVIDIA NCP-AAI: Top 3 Tricks to Score 90%+",
+    "url": "https://www.youtube.com/watch?v=NRz3r8t2XTM",
+    "note": "英文长情景题抓关键约束与快速排除过度设计干扰项的实战技巧"
+  },
+  {
+    "id": "yt15",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D1",
+    "channel": "Manifold AI Learning",
+    "title": "Domain 1 - Reactive vs Deliberative AI Agents (NCP-AAI)",
+    "url": "https://www.youtube.com/watch?v=2enMQfivwFU",
+    "note": "聚焦反应式、审慎式与混合式架构的考题辨析"
+  },
+  {
+    "id": "yt16",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D1",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 01/34: Agent Architecture Fundamentals",
+    "url": "https://www.youtube.com/watch?v=jzFAqPIaEwM",
+    "note": "34讲对标官方细项系列开篇，含高频考场陷阱(The Traps)与快问自测"
+  },
+  {
+    "id": "yt17",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D1",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 02/34: ReAct and Reasoning-Action Loops",
+    "url": "https://www.youtube.com/watch?v=v8Z9b8j_Gjo",
+    "note": "精讲ReAct推理行动循环与外部观察纠偏防幻觉"
+  },
+  {
+    "id": "yt18",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D1",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 03/34: Multi-Agent Orchestration Patterns",
+    "url": "https://www.youtube.com/watch?v=4VAcnHU5scs",
+    "note": "精准辨析Supervisor/Hierarchical/Parallel/Router及防过度设计陷阱"
+  },
+  {
+    "id": "yt19",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D2",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 09/34: Error Handling and Recovery",
+    "url": "https://www.youtube.com/watch?v=i1Jm46YOl2I",
+    "note": "必看！瞬时vs永久错误、退避+抖动、断路器Closed/Open/Half-Open与幂等键"
+  },
+  {
+    "id": "yt20",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D3",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 13/34: Structured User Feedback",
+    "url": "https://www.youtube.com/watch?v=LShpAkX4P3M",
+    "note": "对应考纲3.3：低摩擦结构化用户反馈与回归评测闭环"
+  },
+  {
+    "id": "yt21",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D5",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 19/34: Agent Memory",
+    "url": "https://www.youtube.com/watch?v=VGMcJCRNVcM",
+    "note": "对应考纲5.1：短期工作记忆与语义/情景/程序性长期记忆管理"
+  },
+  {
+    "id": "yt22",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D5",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 20/34: Reasoning and Task Decomposition",
+    "url": "https://www.youtube.com/watch?v=EvZLHxQzwh4",
+    "note": "对应考纲5.2：CoT/ToT思维树与DAG任务分解"
+  },
+  {
+    "id": "yt23",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D7",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 27/34: TensorRT-LLM and Dynamo-Triton",
+    "url": "https://www.youtube.com/watch?v=_0mGxA5xpjs",
+    "note": "神级提分课！Prefix Cache/In-Flight Batching/Speculative/Triton Ensemble速记"
+  },
+  {
+    "id": "yt24",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D8",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 30/34: Versioning and Continuous Improvement",
+    "url": "https://www.youtube.com/watch?v=hvvOYmx1-oE",
+    "note": "对应考纲8.4：全栈版本快照回滚与生产持续改进"
+  },
+  {
+    "id": "yt25",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "D10",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI 34/34: Transparency and Human Oversight",
+    "url": "https://www.youtube.com/watch?v=gOJsLscll1o",
+    "note": "对应考纲10.3/10.4：风险分级审批、防橡皮图章、禁止直接扔原始CoT"
+  },
+  {
+    "id": "yt26",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "综合场景",
+    "channel": "CoreConceptLearning",
+    "title": "NCP-AAI Scenario 01/5: A Customer Service Multi-Agent Assistant",
+    "url": "https://www.youtube.com/watch?v=9WnfFguyzVk",
+    "note": "综合场景串讲：把架构、工具、护栏与HITL融会贯通"
+  },
+  {
+    "id": "yt27",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "全真模拟",
+    "channel": "CoreConceptLearning",
+    "title": "NVIDIA NCP-AAI Practice Exam 5: 65 Agentic AI Professional Questions Explained",
+    "url": "https://www.youtube.com/watch?v=wpOOydV-83M",
+    "note": "65题全英文真题风格深度带刷，适应考场英语长题干节奏"
+  },
+  {
+    "id": "yt28",
+    "track": "NCP-AAI考纲专讲",
+    "lang": "EN",
+    "domains": "全真模拟",
+    "channel": "NCP-AAI Exam Prep",
+    "title": "Nvidia Agentic AI (NCP AAI) Practice Test 2026 (10 Realistic Questions)",
+    "url": "https://www.youtube.com/watch?v=wnVidLTq8XY",
+    "note": "10道高仿真英文模拟题逐题解析热身"
+  },
+  {
+    "id": "yt29",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D1, D7",
+    "channel": "NVIDIA Developer",
+    "title": "Agentic AI 101 | NVIDIA GTC",
+    "url": "https://www.youtube.com/watch?v=ETq3ZTqxFlo",
+    "note": "GTC官方总览：理解NVIDIA全栈企业级Agentic AI架构视角"
+  },
+  {
+    "id": "yt30",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D4, D7",
+    "channel": "NVIDIA Developer",
+    "title": "Deploying Generative AI in Production with NVIDIA NIM",
+    "url": "https://www.youtube.com/watch?v=bpOvayHifNQ",
+    "note": "3分钟秒懂NIM微服务与Triton/TensorRT-LLM底层引擎协作关系"
+  },
+  {
+    "id": "yt31",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D7",
+    "channel": "NVIDIA Developer",
+    "title": "Intro to NVIDIA NIM for AI Builders",
+    "url": "https://www.youtube.com/watch?v=X12Li9eakF8",
+    "note": "面向开发者的NIM快速上手与OpenAI兼容标准API调用"
+  },
+  {
+    "id": "yt32",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D3, D7",
+    "channel": "NVIDIA Developer",
+    "title": "Optimize Your AI Agent Workflows with NVIDIA NeMo Agent Toolkit",
+    "url": "https://www.youtube.com/watch?v=yrqdvBLAI3k",
+    "note": "演示NeMo Agent Toolkit(原AgentIQ)内置Profiler如何剖析延迟与Token瓶颈"
+  },
+  {
+    "id": "yt33",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D1, D7",
+    "channel": "NVIDIA Developer",
+    "title": "NVIDIA NeMo Agent Toolkit Connects MCP tools and NVIDIA NIM",
+    "url": "https://www.youtube.com/watch?v=yYv8lBIyqn0",
+    "note": "官方演示跨框架连接MCP工具与NIM构建优化多智能体系统"
+  },
+  {
+    "id": "yt34",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D7",
+    "channel": "NVIDIA Developer",
+    "title": "Make your AI agents production-ready with Nvidia's NeMo Toolkit",
+    "url": "https://www.youtube.com/watch?v=N72-fAI5V9k",
+    "note": "把原型Agent升级为生产就绪系统的NeMo工具链实操"
+  },
+  {
+    "id": "yt35",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D3, D8",
+    "channel": "NVIDIA Developer",
+    "title": "Optimize AI Agents with Continuous Model Distillation (Data Flywheel)",
+    "url": "https://www.youtube.com/watch?v=hTYrjYbFHyU",
+    "note": "必看！深度拆解NVIDIA Data Flywheel如何将大模型轨迹蒸馏为低延迟小模型"
+  },
+  {
+    "id": "yt36",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D6, D7",
+    "channel": "NVIDIA Developer",
+    "title": "How to Build a Document Processing Pipeline for RAG with Nemotron",
+    "url": "https://www.youtube.com/watch?v=RzWXAI69G90",
+    "note": "演示NeMo Retriever多模态提取保留Markdown财报表格，攻克Linearization Loss"
+  },
+  {
+    "id": "yt37",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D2, D6, D7",
+    "channel": "NVIDIA Developer",
+    "title": "Build a Custom AI Agent With NVIDIA Nemotron RAG Models",
+    "url": "https://www.youtube.com/watch?v=LOhIdijVno0",
+    "note": "端到端展示Nemotron RAG + NIM + ReAct Agent构建流程"
+  },
+  {
+    "id": "yt38",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D7, D9",
+    "channel": "NVIDIA Guardrails Tutorial",
+    "title": "NeMo Guardrails: Input, Dialog, Retrieval and Output Rails",
+    "url": "https://www.youtube.com/watch?v=qs7c_kSIkqU",
+    "note": "直观演示五大可编程护栏在防越狱、控话题、防RAG注入和防幻觉中的执行顺序"
+  },
+  {
+    "id": "yt39",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D4, D7",
+    "channel": "AI Infra Deep Dive",
+    "title": "Triton vs vLLM | Which AI Inference Server Should You Choose?",
+    "url": "https://www.youtube.com/watch?v=otbQwzNG0FU",
+    "note": "选型必看：纯LLM快部署vs企业多框架异构模型托管(Triton)"
+  },
+  {
+    "id": "yt40",
+    "track": "NVIDIA官方技术栈",
+    "lang": "EN",
+    "domains": "D4, D8",
+    "channel": "NVIDIA Infra Prep",
+    "title": "RAPIDS, NeMo, TensorRT, Triton, DCGM",
+    "url": "https://www.youtube.com/watch?v=_Gu6TFmCX80",
+    "note": "串联理解NVIDIA基础设施核心组件、GPU Operator与DCGM遥测"
+  },
+  {
+    "id": "yt41",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D1–D3, D6, D9",
+    "channel": "Krish Naik",
+    "title": "Complete Agentic AI Course In 10 Hours (LangChain, LangGraph, RAG, Guardrails, Evals)",
+    "url": "https://www.youtube.com/watch?v=rV3HJ4LEZ7k",
+    "note": "190万+播放2026年度神课！按章节跳看LangGraph、RAG、Guardrails与Evals"
+  },
+  {
+    "id": "yt42",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D1, D2, D6",
+    "channel": "freeCodeCamp",
+    "title": "Agentic AI – Complete Course for Beginners",
+    "url": "https://www.youtube.com/watch?v=Zy7EXDONlTY",
+    "note": "纯新手友好，手把手写出带RAG与工具调用的LangGraph智能体"
+  },
+  {
+    "id": "yt43",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D6",
+    "channel": "Krish Naik",
+    "title": "Complete RAG Crash Course With Langchain In 2 Hours",
+    "url": "https://www.youtube.com/watch?v=o126p1QN_RI",
+    "note": "2小时速通RAG文档切分、嵌入、向量库与检索链实战"
+  },
+  {
+    "id": "yt44",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D3",
+    "channel": "James Briggs",
+    "title": "AI Agent Evaluation with RAGAS",
+    "url": "https://www.youtube.com/watch?v=-_52DIIOsCE",
+    "note": "高赞精讲Faithfulness/Context Precision/Recall/Answer Relevancy四大指标"
+  },
+  {
+    "id": "yt45",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D3",
+    "channel": "RAG Eval Tutorial",
+    "title": "RAG Evaluation Metrics Tutorial",
+    "url": "https://www.youtube.com/watch?v=f8zMrSysnjY",
+    "note": "实战对比Local/Global/Hybrid模式下的RAGAS与GraphRAG评估面板"
+  },
+  {
+    "id": "yt46",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D4",
+    "channel": "LLM Infra Explained",
+    "title": "How Production LLMs Actually Work",
+    "url": "https://www.youtube.com/watch?v=6w_czLQZGP0",
+    "note": "一镜到底拆解生产LLM请求全链路：网关→路由→Prefill/KV Cache→Decode→监控"
+  },
+  {
+    "id": "yt47",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D4, D7",
+    "channel": "MLOps实战",
+    "title": "How to Deploy and Serve Multiple AI Models on NVIDIA Triton (EKS)",
+    "url": "https://www.youtube.com/watch?v=i08XX71wSdI",
+    "note": "实战在Kubernetes(EKS)上使用Triton同时部署和扩展多模态模型"
+  },
+  {
+    "id": "yt48",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D4",
+    "channel": "MLOps实战",
+    "title": "How FAANG Companies Deploy LLMs in Production",
+    "url": "https://www.youtube.com/watch?v=Q6N3fSPeBzg",
+    "note": "大厂生产级K8s + Triton高并发部署与弹性扩缩容经验"
+  },
+  {
+    "id": "yt49",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D8",
+    "channel": "KodeKloud",
+    "title": "LangSmith Tutorial for Beginners",
+    "url": "https://www.youtube.com/watch?v=XkekH2z94Fo",
+    "note": "零基础搞懂Trace、Span树形耗时分析与线上错误追踪"
+  },
+  {
+    "id": "yt50",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D3, D8",
+    "channel": "AI Engineer",
+    "title": "How to Debug, Evaluate, and Ship Reliable AI Agents with LangSmith",
+    "url": "https://www.youtube.com/watch?v=oSjAbx67f0k",
+    "note": "结合评测、调试与监控交付高可靠生产级Agent"
+  },
+  {
+    "id": "yt51",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D7, D9",
+    "channel": "Krish Naik",
+    "title": "2-NVIDIA NeMo Guardrails Tutorial: Defend RAG Apps Against Prompt Injection",
+    "url": "https://www.youtube.com/watch?v=-7VgYNiGxYw",
+    "note": "代码实操：给RAG应用接入NeMo Guardrails抵御提示词注入"
+  },
+  {
+    "id": "yt52",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D7, D9",
+    "channel": "Krish Naik",
+    "title": "3- AI Safety And LLM Security - Nvidia NeMo Guardrails Crash Course",
+    "url": "https://www.youtube.com/watch?v=BtZ3nAk03m8",
+    "note": "AI安全与LLM护栏速成，覆盖输入/输出过滤与合规边界"
+  },
+  {
+    "id": "yt53",
+    "track": "代码部署与评估实战",
+    "lang": "EN",
+    "domains": "D9",
+    "channel": "AI Safety Beginners",
+    "title": "Guardrails Crash Course for Beginners (NeMo Guardrails, Llama Guard, Guardrails AI)",
+    "url": "https://www.youtube.com/watch?v=XbriX2aYgqw",
+    "note": "横向对比NeMo Guardrails、Llama Guard与Guardrails AI的选型思路"
+  }
+]
